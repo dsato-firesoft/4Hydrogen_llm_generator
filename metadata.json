@@ -1,0 +1,6 @@
+{
+  "name": "ZIPUP ローダー — 巻・章 読み仮名照合ワークベンチ",
+  "description": "複数巻・全章ZIPコーパスの3分割区間処理、原文・ひらがな読み照合、用語統一、形式・ZIP整合性検査を行う編集ワークベンチ。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
